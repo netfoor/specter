@@ -8,7 +8,17 @@
       content="Specter conecta a personas y empresas con abogados especializados y reúne contratación, comunicación y expediente en un solo lugar. Entorno de demostración."
     />
     <link rel="icon" type="image/png" href="/logotipo-96.png" />
-    <meta name="theme-color" content="#ffffff" />
+    <meta name="theme-color" content="#fdfdfd" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('tema')
+          if (t !== 'claro' && t !== 'oscuro')
+            t = matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro'
+          document.documentElement.dataset.tema = t
+        } catch (e) {}
+      })()
+    </script>
     <title>Specter</title>
   </head>
   <body>

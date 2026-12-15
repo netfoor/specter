@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { backendConfigurado } from '../app/amplify'
 import { useSesion } from '../features/auth/useSesion'
+import { BotonTema } from './BotonTema'
 
 export function Header() {
   const sesion = useSesion()
@@ -38,6 +39,7 @@ export function Header() {
             </Link>
           )}
           {sesion.estado === 'autenticado' && <Link to="/mi-espacio">Mi espacio</Link>}
+          <BotonTema />
         </nav>
       </div>
     </header>

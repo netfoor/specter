@@ -84,14 +84,14 @@ img {
 .demo-banner {
   padding: 6px var(--e3);
   background: var(--marca-profunda);
-  color: var(--blanco);
+  color: var(--sobre-marca);
   font-size: 13px;
   line-height: 1.4;
   text-align: center;
 }
 
 .header {
-  background: rgb(255 255 255 / 0.88);
+  background: var(--vidrio);
   backdrop-filter: saturate(180%) blur(20px);
   -webkit-backdrop-filter: saturate(180%) blur(20px);
   border-bottom: var(--linea-grosor) solid var(--linea);
@@ -151,7 +151,7 @@ img {
 .nav a.nav__registro {
   padding: 0 18px;
   background: var(--marca-profunda);
-  color: var(--blanco);
+  color: var(--sobre-marca);
   font-weight: 600;
 }
 
@@ -178,7 +178,7 @@ img {
   padding: var(--e2) var(--e3);
   border-radius: var(--radio);
   background: var(--marca);
-  color: var(--blanco);
+  color: var(--sobre-marca);
 }
 
 .saltar:focus {
@@ -203,7 +203,7 @@ img {
     grid-auto-columns: minmax(0, 1fr);
     grid-auto-flow: column;
     padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
-    background: rgb(255 255 255 / 0.92);
+    background: var(--vidrio);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
     border-top: var(--linea-grosor) solid var(--linea);
@@ -371,7 +371,7 @@ img {
 
 .boton--primario {
   background: var(--marca);
-  color: var(--blanco);
+  color: var(--sobre-marca);
 }
 
 .boton--primario:hover:not(:disabled) {
@@ -498,7 +498,7 @@ img {
 
 .seccion--marca {
   background: var(--marca-profunda);
-  color: var(--blanco);
+  color: var(--sobre-marca);
 }
 
 .seccion--marca .entrada {
@@ -1115,11 +1115,11 @@ img {
 
 .mosaico .mosaico__principal {
   background: var(--marca-profunda);
-  color: var(--blanco);
+  color: var(--sobre-marca);
 }
 
 .mosaico .mosaico__principal svg {
-  color: var(--blanco);
+  color: var(--sobre-marca);
 }
 
 .mosaico .mosaico__principal:hover {
@@ -1311,7 +1311,7 @@ h4.directorio__nombre {
   padding: 10px 10px 10px 20px;
   border-radius: 20px;
   background: var(--marca-profunda);
-  color: var(--blanco);
+  color: var(--sobre-marca);
   box-shadow: var(--sombra-flotante);
 }
 
@@ -1323,7 +1323,7 @@ h4.directorio__nombre {
 
 .barra-comparar .nota {
   margin: 0;
-  color: var(--blanco);
+  color: var(--sobre-marca);
 }
 
 .barra-comparar .boton--primario {
@@ -1423,7 +1423,7 @@ h4.directorio__nombre {
   padding: var(--e3) 12px;
   overflow-y: auto;
   border-radius: 20px;
-  background: #eff2f5;
+  background: var(--banda);
 }
 
 .nia .nia__mensajes {
@@ -1458,7 +1458,7 @@ h4.directorio__nombre {
   align-self: flex-end;
   border-radius: 20px 20px 6px 20px;
   background: var(--marca);
-  color: var(--blanco);
+  color: var(--sobre-marca);
 }
 
 .nia__mensaje--usuario strong {
@@ -1636,4 +1636,42 @@ h4.directorio__nombre {
 
 .aviso-legal p + p {
   margin-top: var(--e2);
+}
+
+/* Botón de modo claro/oscuro */
+.boton-tema {
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: var(--linea-grosor) solid var(--linea-fuerte);
+  border-radius: var(--radio-pildora);
+  background: transparent;
+  color: var(--tinta);
+  cursor: pointer;
+}
+
+.boton-tema:hover {
+  background: var(--bruma);
+}
+
+/* Logotipo de fondo claro: en modo oscuro va sobre una pieza clara. */
+:root[data-tema='oscuro'] .marca img,
+:root[data-tema='oscuro'] img[src='/logotipo.png'] {
+  border-radius: 12px;
+  background: #fdfdfd;
+}
+
+/* Amplify UI (formulario de ingreso) con los colores del tema */
+.ingreso [data-amplify-authenticator] {
+  --amplify-colors-background-primary: var(--blanco);
+  --amplify-colors-background-secondary: var(--banda);
+  --amplify-colors-font-primary: var(--tinta);
+  --amplify-colors-font-secondary: var(--tinta-2);
+  --amplify-colors-font-interactive: var(--marca);
+  --amplify-colors-border-primary: var(--linea-fuerte);
+  --amplify-colors-border-secondary: var(--linea);
+  --amplify-components-button-primary-color: var(--sobre-marca);
+  --amplify-components-fieldcontrol-color: var(--tinta);
 }
