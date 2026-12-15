@@ -118,8 +118,8 @@ img {
 }
 
 .marca img {
-  width: 44px;
-  height: 44px;
+  width: auto;
+  height: 40px;
   object-fit: contain;
 }
 
@@ -166,8 +166,22 @@ img {
 }
 
 @media (max-width: 420px) {
-  .marca span {
-    display: none;
+  .marca img {
+    height: 26px;
+  }
+
+  .nav a {
+    padding: 0 8px;
+    font-size: 14px;
+  }
+
+  .nav a.nav__registro {
+    padding: 0 12px;
+  }
+
+  .boton-tema {
+    width: 36px;
+    height: 36px;
   }
 }
 
@@ -273,20 +287,11 @@ img {
   justify-content: center;
 }
 
-.portada__ilustracion::before {
-  content: '';
-  position: absolute;
-  inset: 6% 4% 4% 10%;
-  border-radius: 48px;
-  background: var(--bruma);
-}
-
 .portada__ilustracion img {
   position: relative;
   width: 100%;
   max-width: 520px;
   height: auto;
-  aspect-ratio: 1;
   object-fit: contain;
   animation: aparecer 0.6s ease-out both;
 }
@@ -1656,11 +1661,10 @@ h4.directorio__nombre {
   background: var(--bruma);
 }
 
-/* Logotipo de fondo claro: en modo oscuro va sobre una pieza clara. */
+/* El logotipo es marino sobre transparente: en modo oscuro se pasa a blanco. */
 :root[data-tema='oscuro'] .marca img,
-:root[data-tema='oscuro'] img[src='/logotipo.png'] {
-  border-radius: 12px;
-  background: #fdfdfd;
+:root[data-tema='oscuro'] .portada__ilustracion img {
+  filter: brightness(0) invert(1);
 }
 
 /* Amplify UI (formulario de ingreso) con los colores del tema */

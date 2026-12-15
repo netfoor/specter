@@ -64,9 +64,9 @@ export function Landing() {
           <div className="portada__ilustracion">
             <img
               src="/logotipo.png"
-              alt="Ilustración de la justicia con los ojos vendados sosteniendo una balanza, junto a la palabra specter"
-              width={500}
-              height={500}
+              alt="Specter"
+              width={1001}
+              height={235}
             />
           </div>
         </div>
