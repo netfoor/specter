@@ -1679,3 +1679,35 @@ h4.directorio__nombre {
   --amplify-components-button-primary-color: var(--sobre-marca);
   --amplify-components-fieldcontrol-color: var(--tinta);
 }
+
+.ingreso [data-amplify-router] {
+  background-color: var(--blanco);
+  color: var(--tinta);
+}
+
+.ingreso .amplify-input,
+.ingreso .amplify-select {
+  background-color: transparent;
+  color: var(--tinta);
+}
+
+.ingreso .amplify-label,
+.ingreso .amplify-tabs__item[aria-selected='true'] {
+  color: var(--tinta);
+}
+
+.ingreso .amplify-button--primary {
+  background-color: var(--marca);
+  color: var(--sobre-marca);
+}
+
+.ingreso .amplify-button--primary:disabled {
+  background-color: var(--banda);
+  color: var(--gris);
+}
+
+.ingreso .amplify-field-group__outer-end .amplify-button {
+  background-color: transparent;
+  color: var(--tinta);
+  border-color: var(--linea-fuerte);
+}

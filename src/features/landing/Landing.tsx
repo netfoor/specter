@@ -24,7 +24,7 @@ export function Landing() {
           <div className="portada__texto">
             <p className="distintivo">
               <ShieldCheck size={16} aria-hidden="true" />
-              Abogados revisados por Specter
+              Abogados revisados por SPECT
             </p>
             <h1 className="titulo-pagina">
               Encuentra al abogado adecuado y lleva tu asunto en un solo lugar
@@ -64,7 +64,7 @@ export function Landing() {
           <div className="portada__ilustracion">
             <img
               src="/logotipo.png"
-              alt="Specter"
+              alt="SPECT"
               width={1001}
               height={235}
             />
@@ -83,7 +83,7 @@ export function Landing() {
           <div
             className="fases"
             role="group"
-            aria-label="Recorrido de un asunto en Specter"
+            aria-label="Recorrido de un asunto en SPECT"
           >
             {FASES.map(({ nombre, etapas }, i) => {
               const Icono = ICONO_FASE[i]
@@ -195,7 +195,7 @@ export function Landing() {
           <h2 className="titulo-seccion">Cada monto, con su desglose</h2>
           <p className="entrada entrada--centrada">
             Antes de aceptar un contrato verás cuánto cobra el abogado, cuánto retiene
-            Specter y cuánto recibe el abogado.
+            SPECT y cuánto recibe el abogado.
           </p>
           <Desglose
             honorarios={EJEMPLO_HONORARIOS}

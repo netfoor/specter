@@ -8,21 +8,21 @@ export function Terminos() {
       <div className="contenedor contenedor--angosto texto-legal">
         <h1 className="titulo-pagina">Términos de uso de la demostración</h1>
         <p className="aviso">
-          Versión para el entorno de demostración de Specter, pendiente de revisión
+          Versión para el entorno de demostración de SPECT, pendiente de revisión
           jurídica.
         </p>
         <p className="nota">Última actualización: {ULTIMA_ACTUALIZACION}.</p>
 
         <h2 className="subtitulo">1. Qué es este entorno</h2>
         <p>
-          Specter está en construcción. Este entorno sirve para mostrar el funcionamiento
+          SPECT está en construcción. Este entorno sirve para mostrar el funcionamiento
           de la plataforma y recibir comentarios. No es un servicio en operación y puede
           cambiar, interrumpirse o reiniciarse en cualquier momento, incluidos sus datos.
         </p>
 
         <h2 className="subtitulo">2. Lo que este entorno no hace</h2>
         <ul>
-          <li>Specter no es un despacho y no presta asesoría jurídica.</li>
+          <li>SPECT no es un despacho y no presta asesoría jurídica.</li>
           <li>
             NIA orienta y clasifica; no sustituye a un abogado ni presta servicios
             jurídicos.

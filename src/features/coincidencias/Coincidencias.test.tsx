@@ -112,7 +112,7 @@ describe('Coincidencias', () => {
     expect(ideal.getByText('100')).toBeInTheDocument()
     expect(ideal.getByText(/Ejerce en Puebla\./)).toBeInTheDocument()
     expect(ideal.getAllByText('Cumple').length).toBe(5)
-    expect(ideal.getByText('Verificado manualmente por Specter')).toBeInTheDocument()
+    expect(ideal.getByText('Verificado manualmente por SPECT')).toBeInTheDocument()
 
     const lejos = within(
       screen.getByRole('heading', { name: 'Lorena Lejos' }).closest('li')!,

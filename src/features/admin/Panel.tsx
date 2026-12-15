@@ -150,7 +150,7 @@ function PerfilesPanel() {
       <h2 className="subtitulo">Perfiles de abogados</h2>
       <p className="nota">
         Antes de marcar un perfil como verificado, comprueba su cédula en el Registro
-        Nacional de Profesionistas de la SEP. Specter no hace esa consulta de forma
+        Nacional de Profesionistas de la SEP. SPECT no hace esa consulta de forma
         automática.
       </p>
       {fallo && (

@@ -57,7 +57,7 @@ export function Directorio() {
       <div className="contenedor">
         <h1 className="titulo-pagina">Abogados</h1>
         <p className="entrada">
-          Perfiles que un administrador de Specter revisó y publicó. Consulta su
+          Perfiles que un administrador de SPECT revisó y publicó. Consulta su
           experiencia antes de decidir.
         </p>
 
@@ -166,5 +166,5 @@ export function Directorio() {
 }
 
 export function Sello() {
-  return <p className="sello">Verificado manualmente por Specter</p>
+  return <p className="sello">Verificado manualmente por SPECT</p>
 }

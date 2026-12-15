@@ -8,7 +8,7 @@ export function AvisoPrivacidad() {
       <div className="contenedor contenedor--angosto texto-legal">
         <h1 className="titulo-pagina">Aviso de privacidad</h1>
         <p className="aviso">
-          Versión para el entorno de demostración de Specter, pendiente de revisión
+          Versión para el entorno de demostración de SPECT, pendiente de revisión
           jurídica. Antes de recabar datos de personas reales deben completarse la
           identidad y el domicilio del responsable.
         </p>
@@ -25,7 +25,7 @@ export function AvisoPrivacidad() {
         <ul>
           <li>
             Cuenta: nombre, correo electrónico y tipo de cuenta (cliente o abogado). La
-            contraseña la gestiona el servicio de autenticación y Specter no la conoce.
+            contraseña la gestiona el servicio de autenticación y SPECT no la conoce.
           </li>
           <li>
             Perfil profesional de abogados: nombre, materias, especialidades, ciudad,
@@ -47,7 +47,7 @@ export function AvisoPrivacidad() {
           </li>
         </ul>
         <p>
-          Specter no solicita datos personales sensibles. Por su naturaleza, la
+          SPECT no solicita datos personales sensibles. Por su naturaleza, la
           descripción de un asunto o un documento podría contenerlos: en esta demostración
           no ingreses información real tuya ni de otras personas.
         </p>

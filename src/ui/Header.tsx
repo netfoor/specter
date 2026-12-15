@@ -11,7 +11,7 @@ export function Header() {
         Saltar al contenido
       </a>
       <div className="contenedor header__fila">
-        <Link to="/" className="marca" aria-label="Specter, inicio">
+        <Link to="/" className="marca" aria-label="SPECT, inicio">
           <img src="/logotipo-96.png" alt="" width={171} height={40} />
         </Link>
         <nav aria-label="Principal" className="nav">

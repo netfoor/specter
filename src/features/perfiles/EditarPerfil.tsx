@@ -49,7 +49,7 @@ function describirEstado(p: Perfil | null): string {
   if (!p) return 'Aún no tienes perfil. Complétalo y guárdalo para enviarlo a revisión.'
   const verificacion = estadoVerificacionDe(p.estadoVerificacion)
   if (verificacion === 'RECHAZADO') {
-    return 'Tu perfil no pasó la revisión. Corrige tus datos y contacta al equipo de Specter.'
+    return 'Tu perfil no pasó la revisión. Corrige tus datos y contacta al equipo de SPECT.'
   }
   if (p.publicado) {
     return verificacion === 'VERIFICADO_MANUAL'
@@ -346,7 +346,7 @@ function Formulario({ inicial, nombre }: { inicial: Perfil | null; nombre: strin
           <Campo
             id="p-cedula"
             etiqueta="Número de cédula profesional"
-            ayuda="Solo la ve el equipo de Specter al revisar tu perfil. No se publica."
+            ayuda="Solo la ve el equipo de SPECT al revisar tu perfil. No se publica."
             error={errores.cedula}
           >
             <input
