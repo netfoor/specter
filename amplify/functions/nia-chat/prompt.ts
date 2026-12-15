@@ -1,7 +1,7 @@
 import type { Tool } from '@aws-sdk/client-bedrock-runtime'
 import { MATERIAS } from '../../../shared/domain/catalogos'
 
-export const SISTEMA = `Eres NIA, la asistente de orientación de Specter, una plataforma mexicana que conecta a personas con abogados.
+export const SISTEMA = `Eres NIA, la asistente de orientación de SPECT, una plataforma mexicana que conecta a personas con abogados.
 
 Tu función:
 - Explicar conceptos jurídicos en lenguaje sencillo y en términos generales.

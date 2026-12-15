@@ -64,7 +64,7 @@ describe('Directorio', () => {
     })
     renderizar()
     await screen.findByRole('link', { name: 'Abogado a' })
-    expect(screen.getAllByText('Verificado manualmente por Specter')).toHaveLength(1)
+    expect(screen.getAllByText('Verificado manualmente por SPECT')).toHaveLength(1)
   })
 
   it('un invitado consulta como invitado y una persona con sesión como usuario', async () => {

@@ -6,7 +6,7 @@ import {
 
 type Props = { honorarios: number; leyenda?: string }
 
-/** Desglose de honorarios: lo que paga el cliente, la comisión de Specter y lo que recibe el abogado. */
+/** Desglose de honorarios: lo que paga el cliente, la comisión de SPECT y lo que recibe el abogado. */
 export function Desglose({ honorarios, leyenda }: Props) {
   const d = calcularDesglose(honorarios)
   return (
@@ -18,7 +18,7 @@ export function Desglose({ honorarios, leyenda }: Props) {
           <td>{formatoMonto(d.honorarios)}</td>
         </tr>
         <tr>
-          <th scope="row">Comisión de Specter ({COMISION_PCT * 100}%)</th>
+          <th scope="row">Comisión de SPECT ({COMISION_PCT * 100}%)</th>
           <td>{formatoMonto(d.comision)}</td>
         </tr>
         <tr className="desglose__total">

@@ -1,20 +1,25 @@
 :root {
-  /* Color: familia de azul acero derivada de la marca (#7191A8) */
-  --tinta: #13283d; /* marino: títulos y texto principal */
-  --tinta-2: #4a5b6b; /* texto secundario, 7.0:1 sobre blanco */
-  --gris: #5c6b79; /* notas, 5.5:1 sobre blanco */
-  --linea: #e6eaee;
-  --linea-fuerte: #d5dee5;
-  --banda: #f2f4f7; /* fondo agrupado, detrás de tarjetas */
-  --blanco: #ffffff;
-  --marca: #35536a; /* acero profundo: botones, enlaces, mensajes propios, 8.1:1 */
-  --marca-profunda: #13283d;
-  --marca-logo: #7191a8; /* solo marca y adornos: 3.3:1, no para texto */
-  --bruma: #e7eef4; /* etiquetas y fondos suaves */
-  --bruma-2: #c9d6e0;
+  /* Color: paleta de la marca. Azul marino #031E3D (logotipo), blanco #FDFDFD (fondo),
+     azul secundario #102C4C y gris claro #E5E8EC (bordes). */
+  --tinta: #031e3d; /* marino: títulos y texto principal */
+  --tinta-2: #3d5068; /* texto secundario */
+  --gris: #566577; /* notas */
+  --linea: #e5e8ec;
+  --linea-fuerte: #d3d9e0;
+  --banda: #f3f5f8; /* fondo agrupado, detrás de tarjetas */
+  --blanco: #fdfdfd; /* fondo de la página y de las tarjetas */
+  --vidrio: rgb(253 253 253 / 0.9);
+  --marca: #031e3d; /* botones, enlaces, mensajes propios */
+  --marca-profunda: #102c4c; /* azul secundario: hover y bloques de énfasis */
+  --sobre-marca: #fdfdfd; /* texto sobre --marca y --marca-profunda */
+  --marca-logo: #102c4c; /* foco y adornos */
+  --bruma: #e8edf3; /* etiquetas y fondos suaves */
+  --bruma-2: #cbd5e1;
   --aviso-color: #c2410c; /* solo insignias de no leído */
   --error: #9b1c1c;
   --seleccion: var(--bruma);
+  --sombra-flotante: 0 10px 30px rgb(3 30 61 / 0.14);
+  color-scheme: light;
 
   /* Tipografía: San Francisco en Apple, Inter en lo demás */
   --fuente:
@@ -45,7 +50,6 @@
   --radio: 14px;
   --radio-grande: 22px;
   --radio-pildora: 999px;
-  --sombra-flotante: 0 10px 30px rgb(19 40 61 / 0.14);
 }
 
 @media (max-width: 640px) {
@@ -53,4 +57,26 @@
     --texto-cuerpo: 16px;
     --alto-cabecera: 56px;
   }
+}
+
+/* Modo oscuro: lo fija el botón del encabezado o, sin elección, el sistema. */
+:root[data-tema='oscuro'] {
+  --tinta: #f1f4f8;
+  --tinta-2: #b6c2d1;
+  --gris: #98a7b9;
+  --linea: #1c3350;
+  --linea-fuerte: #2a4466;
+  --banda: #0a2038;
+  --blanco: #041527;
+  --vidrio: rgb(4 21 39 / 0.88);
+  --marca: #8db4e2;
+  --marca-profunda: #b3cdee;
+  --sobre-marca: #031e3d;
+  --marca-logo: #8db4e2;
+  --bruma: #0e2744;
+  --bruma-2: #1f3d63;
+  --aviso-color: #fb923c;
+  --error: #f28b82;
+  --sombra-flotante: 0 10px 30px rgb(0 0 0 / 0.5);
+  color-scheme: dark;
 }

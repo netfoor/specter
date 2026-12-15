@@ -15,7 +15,7 @@ const lista = (valores?: readonly (string | null)[] | null) =>
 const FILAS: [string, (p: PerfilPublico) => string][] = [
   [
     'Verificación',
-    (p) => (p.verificadoManual ? 'Verificado manualmente por Specter' : 'Sin verificar'),
+    (p) => (p.verificadoManual ? 'Verificado manualmente por SPECT' : 'Sin verificar'),
   ],
   ['Materias', (p) => p.materias.map(etiquetaMateria).join(', ')],
   ['Especialidades', (p) => lista(p.especialidades)],

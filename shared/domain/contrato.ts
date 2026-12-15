@@ -1,10 +1,10 @@
 import { ETIQUETA_MATERIA, type Materia } from './catalogos'
 
-/** Comisión de Specter: se descuenta de los honorarios del abogado (contexto, sec. XVII). */
+/** Comisión de SPECT: se descuenta de los honorarios del abogado (contexto, sec. XVII). */
 export const COMISION_PCT = 0.1
 
 export const LEYENDA_DEMO =
-  'Documento de demostración generado por Specter. No tiene validez jurídica y no sustituye un contrato revisado por un abogado.'
+  'Documento de demostración generado por SPECT. No tiene validez jurídica y no sustituye un contrato revisado por un abogado.'
 
 export type Desglose = {
   honorarios: number
@@ -62,11 +62,11 @@ export function textoDeContrato(d: DatosContrato): string {
     `1. Partes. Celebran este contrato ${d.cliente}, como cliente, y ${d.abogado}, como abogado o abogada que presta el servicio.`,
     `2. Objeto. Atención del asunto «${d.asunto.titulo}», de materia ${materia.toLowerCase()}, descrito por el cliente así: ${d.asunto.descripcion}`,
     `3. Alcance. ${d.alcance}`,
-    `4. Honorarios. ${formatoMonto(honorarios)} por el alcance descrito. De ese monto, Specter retiene una comisión de ${formatoMonto(comision)} (${COMISION_PCT * 100}%) y el abogado recibe ${formatoMonto(abogadoRecibe)}. Los impuestos aplicables están por definir.`,
+    `4. Honorarios. ${formatoMonto(honorarios)} por el alcance descrito. De ese monto, SPECT retiene una comisión de ${formatoMonto(comision)} (${COMISION_PCT * 100}%) y el abogado recibe ${formatoMonto(abogadoRecibe)}. Los impuestos aplicables están por definir.`,
     `5. Forma de pago. ${d.formaDePago} En esta demostración no se cobra ni se mueve dinero.`,
     '6. Obligaciones. El abogado atenderá el asunto con diligencia y mantendrá informado al cliente. El cliente entregará la información y los documentos que se le pidan con veracidad.',
     '7. Confidencialidad y datos personales. Ambas partes guardarán reserva sobre la información del asunto y tratarán los datos personales conforme a la legislación aplicable.',
-    '8. Comunicación. Las partes se comunicarán por el expediente del asunto en Specter.',
+    '8. Comunicación. Las partes se comunicarán por el expediente del asunto en SPECT.',
     '9. Terminación. Cualquiera de las partes podrá dar por terminado el servicio en los términos que acuerden por escrito.',
     '10. Jurisdicción. Pendiente de definir.',
   ].join('\n\n')

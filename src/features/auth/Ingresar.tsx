@@ -25,7 +25,7 @@ const components = {
         <>
           <Authenticator.SignUp.FormFields />
           <fieldset className="rol-registro">
-            <legend>¿Cómo usarás Specter?</legend>
+            <legend>¿Cómo usarás SPECT?</legend>
             <label>
               <input type="radio" name="custom:rol" value={ROLES_DE_REGISTRO[0]} />
               Busco un abogado
@@ -45,7 +45,7 @@ const components = {
 const services = {
   async validateCustomSignUp(formData: Record<string, string>) {
     if (!ROLES_DE_REGISTRO.some((rol) => rol === formData['custom:rol'])) {
-      return { 'custom:rol': 'Elige cómo usarás Specter.' }
+      return { 'custom:rol': 'Elige cómo usarás SPECT.' }
     }
   },
 }

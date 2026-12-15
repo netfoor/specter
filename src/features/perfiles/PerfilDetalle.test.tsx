@@ -43,7 +43,7 @@ describe('PerfilDetalle', () => {
     })
     renderizar()
     expect(await screen.findByRole('heading', { name: 'Ana Pérez' })).toBeInTheDocument()
-    expect(screen.getByText('Verificado manualmente por Specter')).toBeInTheDocument()
+    expect(screen.getByText('Verificado manualmente por SPECT')).toBeInTheDocument()
     expect(screen.getByText('Civil, Familiar')).toBeInTheDocument()
     expect(screen.getByText('$5,000 a $20,000')).toBeInTheDocument()
     expect(screen.getByText('8 años')).toBeInTheDocument()
@@ -65,7 +65,7 @@ describe('PerfilDetalle', () => {
     renderizar()
     await screen.findByRole('heading', { name: 'Beto' })
     expect(
-      screen.queryByText('Verificado manualmente por Specter'),
+      screen.queryByText('Verificado manualmente por SPECT'),
     ).not.toBeInTheDocument()
   })
 

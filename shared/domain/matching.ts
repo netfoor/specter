@@ -224,7 +224,7 @@ function evaluarVerificacion(perfil: PerfilParaMatching): Criterio {
         'VERIFICACION',
         'Verificación',
         'cumple',
-        'Perfil verificado manualmente por Specter.',
+        'Perfil verificado manualmente por SPECT.',
         PESOS.VERIFICACION,
       )
     : criterio(
